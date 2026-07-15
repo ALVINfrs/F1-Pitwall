@@ -1,0 +1,16 @@
+@echo off
+echo Starting F1 Pit Wall Services...
+
+echo Starting Laravel Backend on Port 8000...
+start cmd /k "cd backend && php artisan serve"
+
+echo Starting Laravel Reverb WebSocket Server...
+start cmd /k "cd backend && php artisan reverb:start"
+
+echo Starting FastAPI Data Service on Port 8001...
+start cmd /k "cd data-service && uvicorn main:app --port 8001 --reload"
+
+echo Starting React Frontend...
+start cmd /k "cd frontend && npm run dev"
+
+echo All services started! Close the command windows to stop them.

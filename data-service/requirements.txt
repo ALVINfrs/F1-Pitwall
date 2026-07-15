@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+fastf1
+requests
+websockets
+python-dotenv
+piper-tts
+ffmpeg-python

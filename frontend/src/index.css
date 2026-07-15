@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-50: #fafafa;
+  --color-zinc-900: #18181b;
+  --color-zinc-950: #09090b;
+}
+
+:root {
+  --background: var(--color-zinc-50);
+  --foreground: var(--color-zinc-950);
+}
+
+.dark {
+  --background: var(--color-zinc-950);
+  --foreground: var(--color-zinc-50);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}

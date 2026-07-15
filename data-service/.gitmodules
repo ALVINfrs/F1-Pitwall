@@ -1,0 +1,3 @@
+[submodule "open-pit-wall"]
+	path = open-pit-wall
+	url = https://github.com/IAmTomShaw/open-pit-wall.git
